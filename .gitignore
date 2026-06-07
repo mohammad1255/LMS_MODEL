@@ -1,0 +1,6 @@
+# AI model files
+arabic_pdf_summarizer/final_arabic_summarization_model/
+*.safetensors
+
+# Flask temporary uploads
+arabic_pdf_summarizer/uploads/

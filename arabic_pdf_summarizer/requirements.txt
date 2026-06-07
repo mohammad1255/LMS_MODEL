@@ -1,0 +1,14 @@
+transformers==4.46.3
+tokenizers==0.20.3
+datasets==2.19.2
+huggingface_hub==0.26.5
+sentencepiece
+protobuf
+accelerate
+evaluate
+rouge_score
+fsspec==2024.3.1
+
+flask
+PyMuPDF
+werkzeug
